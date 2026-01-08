@@ -1,0 +1,1799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Firevy.co | Professional Website Development Agency | Get Your Custom Website in 7 Days</title>
+    <meta name="description" content="Firevy.co creates high-converting custom websites in 7 days or less. Professional web design & development agency with 100+ satisfied clients. Get your website today!">
+    <meta name="keywords" content="website development, web design agency, custom websites, professional web development, ecommerce websites, business websites">
+    
+    <meta property="og:title" content="Firevy.co | Professional Website Development Agency">
+    <meta property="og:description" content="Get your custom, high-converting website in 7 days or less. 100+ satisfied clients. Professional web design & development.">
+    <meta property="og:type" content="website">
+    
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔥</text></svg>">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* ===== RESET & BASE STYLES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary: #ff5e14;
+            --primary-dark: #e04a00;
+            --secondary: #1a1a2e;
+            --accent: #00c2ff;
+            --light: #ffffff;
+            --dark: #0f1419;
+            --gray: #f8f9fa;
+            --text: #333333;
+            --text-light: #666666;
+            --success: #00a86b;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --border-radius: 12px;
+            --transition: all 0.3s ease;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--light);
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+        
+        h1 {
+            font-size: 3rem;
+        }
+        
+        h2 {
+            font-size: 2.5rem;
+        }
+        
+        h3 {
+            font-size: 1.8rem;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            h3 {
+                font-size: 1.5rem;
+            }
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        section {
+            padding: 80px 0;
+        }
+        
+        /* ===== BUTTONS ===== */
+        .btn {
+            display: inline-block;
+            padding: 18px 36px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-align: center;
+            border-radius: var(--border-radius);
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary);
+            color: var(--light);
+            box-shadow: 0 5px 15px rgba(255, 94, 20, 0.3);
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 94, 20, 0.4);
+        }
+        
+        .btn-secondary {
+            background-color: var(--secondary);
+            color: var(--light);
+            box-shadow: 0 5px 15px rgba(26, 26, 46, 0.2);
+        }
+        
+        .btn-secondary:hover {
+            background-color: #0f0f1f;
+            transform: translateY(-3px);
+        }
+        
+        .btn-large {
+            padding: 22px 50px;
+            font-size: 1.3rem;
+        }
+        
+        .btn-block {
+            display: block;
+            width: 100%;
+        }
+        
+        /* ===== HEADER ===== */
+        .simple-header {
+            background-color: transparent;
+            padding: 20px 0;
+            position: relative;
+            z-index: 1000;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        /* Logo styling */
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 900;
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo img {
+            height: 60px;
+            width: auto;
+        }
+        
+        /* ===== HERO SECTION ===== */
+        .hero {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--dark) 100%);
+            color: var(--light);
+            padding: 100px 0 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ff5e14' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+        
+        .hero-subtitle {
+            font-size: 1.5rem;
+            color: var(--accent);
+            margin-bottom: 2.5rem;
+            font-weight: 600;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .guarantee-badge {
+            display: inline-block;
+            background-color: var(--primary);
+            color: var(--light);
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: 3rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            border: 2px solid var(--accent);
+        }
+        
+        .step-indicator {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            color: var(--accent);
+        }
+        
+        .website-preview {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: var(--border-radius);
+            padding: 30px;
+            max-width: 900px;
+            margin: 0 auto 3rem;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .website-mockup {
+            background-color: var(--light);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+            position: relative;
+        }
+        
+        .browser-bar {
+            background-color: #f1f1f1;
+            padding: 10px 15px;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .browser-dots {
+            display: flex;
+            gap: 8px;
+        }
+        
+        .browser-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+        
+        .dot-red {
+            background-color: #ff5f57;
+        }
+        
+        .dot-yellow {
+            background-color: #ffbd2e;
+        }
+        
+        .dot-green {
+            background-color: #28ca42;
+        }
+        
+        .website-content {
+            padding: 40px;
+            color: var(--text);
+            text-align: left;
+        }
+        
+        .website-content h3 {
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .website-features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .feature {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .feature i {
+            color: var(--primary);
+            font-size: 1.2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .website-features {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* ===== TESTIMONIALS SECTION ===== */
+        .testimonials {
+            background-color: var(--gray);
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+        }
+        
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .testimonial-header {
+            text-align: center;
+            color: var(--primary);
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        
+        .testimonial-card {
+            background-color: var(--light);
+            border-radius: var(--border-radius);
+            padding: 30px;
+            box-shadow: var(--shadow);
+            border-top: 5px solid var(--primary);
+            transition: var(--transition);
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .testimonial-result {
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        
+        .testimonial-text {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: var(--text);
+        }
+        
+        .testimonial-author {
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+        
+        .testimonial-role {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+        
+        .website-mention {
+            display: inline-block;
+            background-color: rgba(255, 94, 20, 0.1);
+            color: var(--primary);
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+        
+        /* ===== HOW IT WORKS SECTION ===== */
+        .how-it-works {
+            background-color: var(--light);
+        }
+        
+        .steps-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        @media (max-width: 992px) {
+            .steps-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+        
+        .step-card {
+            text-align: center;
+            padding: 40px 30px;
+            border-radius: var(--border-radius);
+            background-color: var(--light);
+            box-shadow: var(--shadow);
+            border: 2px solid #f0f0f0;
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        .step-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-10px);
+        }
+        
+        .step-number {
+            position: absolute;
+            top: -25px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 1.5rem;
+        }
+        
+        .step-icon {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .step-card h3 {
+            margin-bottom: 15px;
+        }
+        
+        /* ===== CLIENT VIDEOS SECTION ===== */
+        .client-videos {
+            background-color: var(--dark);
+            color: var(--light);
+            padding: 80px 0;
+        }
+        
+        .client-videos .section-title h2 {
+            color: var(--light);
+        }
+        
+        .client-videos .section-subtitle {
+            color: #aaa;
+        }
+        
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+        
+        .video-container {
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            transition: var(--transition);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .video-container:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            box-shadow: 0 10px 25px rgba(255, 94, 20, 0.2);
+        }
+        
+        .video-player-wrapper {
+            position: relative;
+            width: 100%;
+            background-color: #000;
+            cursor: pointer;
+        }
+        
+        .client-video-element {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #000;
+        }
+        
+        /* Video will adjust to its natural aspect ratio */
+        .video-player-wrapper.horizontal video {
+            width: 100%;
+            height: auto;
+            max-height: 400px;
+        }
+        
+        .video-player-wrapper.vertical video {
+            height: 500px;
+            width: auto;
+            max-width: 100%;
+            margin: 0 auto;
+            display: block;
+        }
+        
+        .video-controls {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .video-player-wrapper:hover .video-controls {
+            opacity: 1;
+        }
+        
+        .video-player-wrapper.playing .video-controls {
+            opacity: 1;
+        }
+        
+        .play-pause-btn, .mute-btn {
+            background-color: rgba(0, 0, 0, 0.6);
+            border: none;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .play-pause-btn:hover, .mute-btn:hover {
+            background-color: var(--primary);
+            transform: scale(1.1);
+        }
+        
+        .video-info {
+            padding: 20px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .video-info h3 {
+            color: var(--light);
+            margin-bottom: 8px;
+            font-size: 1.3rem;
+        }
+        
+        .video-info p {
+            color: #aaa;
+            font-style: italic;
+            margin-top: auto;
+        }
+        
+        .video-play-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(26, 26, 46, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transition: var(--transition);
+            opacity: 1;
+        }
+        
+        .video-player-wrapper.playing .video-play-overlay {
+            opacity: 0;
+            pointer-events: none;
+        }
+        
+        .play-icon-large {
+            font-size: 4rem;
+            color: var(--primary);
+            transition: var(--transition);
+        }
+        
+        .video-play-overlay:hover .play-icon-large {
+            transform: scale(1.1);
+        }
+        
+        @media (max-width: 768px) {
+            .videos-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .video-player-wrapper.vertical video {
+                height: 400px;
+            }
+        }
+        
+        /* ===== PORTFOLIO SECTION ===== */
+        .portfolio {
+            background-color: var(--light);
+        }
+        
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .portfolio-item {
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .portfolio-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .portfolio-img {
+            height: 250px;
+            background-color: #f5f5f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 4rem;
+        }
+        
+        .portfolio-info {
+            padding: 25px;
+            background-color: white;
+        }
+        
+        .portfolio-info h3 {
+            margin-bottom: 10px;
+        }
+        
+        .portfolio-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+        
+        .portfolio-tag {
+            background-color: rgba(255, 94, 20, 0.1);
+            color: var(--primary);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        
+        /* ===== FOUNDER SECTION ===== */
+        .founder {
+            background-color: var(--dark);
+            color: var(--light);
+        }
+        
+        .founder-container {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 50px;
+            align-items: center;
+        }
+        
+        @media (max-width: 768px) {
+            .founder-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+        }
+        
+        .founder-image {
+            position: relative;
+        }
+        
+        .founder-img-placeholder {
+            width: 100%;
+            height: 300px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            border-radius: var(--border-radius);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .founder-img-placeholder i {
+            font-size: 5rem;
+            color: white;
+        }
+        
+        .founder-badge {
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            background-color: var(--primary);
+            color: white;
+            padding: 15px;
+            border-radius: var(--border-radius);
+            font-weight: 700;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* ===== CTA SECTIONS ===== */
+        .cta-section {
+            background-color: var(--primary);
+            color: var(--light);
+            text-align: center;
+            padding: 100px 0;
+        }
+        
+        .cta-section h2 {
+            font-size: 2.8rem;
+            margin-bottom: 2rem;
+        }
+        
+        .cta-section p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 3rem;
+            opacity: 0.9;
+        }
+        
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: var(--dark);
+            color: var(--light);
+            padding: 60px 0 30px;
+        }
+        
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        @media (max-width: 992px) {
+            .footer-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .footer-container {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .footer-column h4 {
+            margin-bottom: 20px;
+            color: var(--light);
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: #aaa;
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: var(--light);
+            padding-left: 5px;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+        
+        .social-links a:hover {
+            background-color: var(--primary);
+            transform: translateY(-5px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #333;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        
+        .disclaimer {
+            font-size: 0.8rem;
+            color: #777;
+            margin-top: 10px;
+            line-height: 1.5;
+        }
+        
+        /* ===== ORDER MODAL ===== */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .modal-content {
+            background-color: var(--light);
+            color: var(--text);
+            border-radius: var(--border-radius);
+            width: 100%;
+            max-width: 700px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+        
+        .modal-header {
+            padding: 25px 30px;
+            background-color: var(--primary);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .modal-header h3 {
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .close-modal {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+            line-height: 1;
+        }
+        
+        .modal-body {
+            padding: 30px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 15px;
+            border-radius: var(--border-radius);
+            border: 1px solid #ddd;
+            background-color: #f9f9f9;
+            color: var(--text);
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+        
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            background-color: white;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        @media (max-width: 576px) {
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .website-type-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 10px;
+        }
+        
+        .website-type-option {
+            border: 2px solid #ddd;
+            border-radius: var(--border-radius);
+            padding: 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .website-type-option:hover {
+            border-color: var(--primary);
+        }
+        
+        .website-type-option.selected {
+            border-color: var(--primary);
+            background-color: rgba(255, 94, 20, 0.05);
+        }
+        
+        /* ===== UTILITY CLASSES ===== */
+        .text-center {
+            text-align: center;
+        }
+        
+        .text-primary {
+            color: var(--primary);
+        }
+        
+        .text-accent {
+            color: var(--accent);
+        }
+        
+        .mb-1 {
+            margin-bottom: 1rem;
+        }
+        
+        .mb-2 {
+            margin-bottom: 2rem;
+        }
+        
+        .mb-3 {
+            margin-bottom: 3rem;
+        }
+        
+        .mt-1 {
+            margin-top: 1rem;
+        }
+        
+        .mt-2 {
+            margin-top: 2rem;
+        }
+        
+        .mt-3 {
+            margin-top: 3rem;
+        }
+        
+        .emoji {
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <div class="simple-header">
+        <div class="container header-container">
+            <div class="logo">
+                <img src="https://firevy.xyz/wp-content/uploads/2025/11/balck-transparent.png" alt="Firevy.co Logo">
+            </div>
+        </div>
+    </div>
+
+    <section class="hero" id="hero">
+        <div class="container">
+            <h1>Get Your Professional, High-Converting Website in <span class="text-accent">7 Days or Less</span></h1>
+            <div class="hero-subtitle">Firevy.co creates stunning, custom websites that attract customers and drive sales. No templates. No delays. Just results.</div>
+            
+            <div class="guarantee-badge">
+                <i class="fas fa-shield-alt"></i> 100% SATISFACTION GUARANTEE: Love your website or we'll redesign it for FREE!
+            </div>
+            
+            <div class="step-indicator">
+                👇 STEP 1: SEE YOUR FUTURE WEBSITE PREVIEW 👇
+            </div>
+            
+            <div class="website-preview">
+                <div class="website-mockup">
+                    <div class="browser-bar">
+                        <div class="browser-dots">
+                            <div class="browser-dot dot-red"></div>
+                            <div class="browser-dot dot-yellow"></div>
+                            <div class="browser-dot dot-green"></div>
+                        </div>
+                    </div>
+                    <div class="website-content">
+                        <h3>Your Professional Business Website</h3>
+                        <p>A custom-designed website that converts visitors into customers. Responsive, fast, and optimized for search engines.</p>
+                        
+                        <div class="website-features">
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Mobile-Friendly Design</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>SEO Optimized</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Fast Loading</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Contact Forms</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Social Media Integration</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Analytics Setup</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <button class="btn btn-primary btn-large" id="mainCtaBtn">GET MY CUSTOM WEBSITE NOW</button>
+                <p class="mt-2" style="opacity: 0.8;">Limited spots available this month. Get started today!</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our <span class="text-primary">Clients Say</span></h2>
+                <div class="section-subtitle">Join 100+ satisfied clients who transformed their online presence with Firevy.co</div>
+            </div>
+            
+            <div class="testimonial-header">
+                <i class="fas fa-arrow-down"></i> SEE WHAT BUSINESS OWNERS ARE SAYING <i class="fas fa-arrow-down"></i>
+            </div>
+            
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-result">300% More Leads</div>
+                    <div class="testimonial-text">"Firevy.co built our e-commerce website in just 5 days. We went from 5 sales/day to 20+ sales/day immediately after launch!"</div>
+                    <div class="testimonial-author">- Rajesh Kumar,</div>
+                    <div class="testimonial-role">Founder of UrbanStyle Fashion</div>
+                    <div class="website-mention"><i class="fas fa-globe"></i> urbanstylefashion.com</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-result">Website in 4 Days</div>
+                    <div class="testimonial-text">"I needed a professional website for my consulting business fast. Firevy.co delivered beyond my expectations in record time!"</div>
+                    <div class="testimonial-author">- Priya Sharma,</div>
+                    <div class="testimonial-role">Business Consultant</div>
+                    <div class="website-mention"><i class="fas fa-globe"></i> priyasharmaconsulting.com</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-result">#1 on Google</div>
+                    <div class="testimonial-text">"Our new website ranked #1 for our main keywords in just 2 months. The SEO optimization Firevy.co did was incredible!"</div>
+                    <div class="testimonial-author">- Amit Patel,</div>
+                    <div class="testimonial-role">Owner of TechSolutions LLP</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-result">₹ 5 Lakh+ in Sales</div>
+                    <div class="testimonial-text">"Our Firevy.co website generated over ₹ 5 Lakh in sales in the first month. The conversion optimization is spot on!"</div>
+                    <div class="testimonial-author">- Sneha Desai,</div>
+                    <div class="testimonial-role">Founder of HomeChef Delights</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-result">50+ Client Inquiries</div>
+                    <div class="testimonial-text">"From 2-3 inquiries per month to 50+ after launching our Firevy.co website. It completely transformed our business!"</div>
+                    <div class="testimonial-author">- Vikram Singh,</div>
+                    <div class="testimonial-role">Architecture Firm Owner</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-result">Redesigned in 7 Days</div>
+                    <div class="testimonial-text">"Our old website was outdated and slow. Firevy.co completely redesigned it in a week, and now it's fast and beautiful!"</div>
+                    <div class="testimonial-author">- Neha Reddy,</div>
+                    <div class="testimonial-role">Marketing Agency Director</div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <button class="btn btn-primary" id="testimonialCtaBtn">START MY WEBSITE PROJECT</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-title">
+                <h2>How <span class="text-primary">Firevy.co Works</span></h2>
+                <div class="section-subtitle">Get your custom website in 3 simple steps</div>
+            </div>
+            
+            <div class="steps-container">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3>Tell Us Your Needs</h3>
+                    <p>Fill out our simple project form. Tell us about your business, your vision, and what you want your website to achieve.</p>
+                </div>
+                
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>We Design & Develop</h3>
+                    <p>Our team creates your custom website. You'll get previews and can request revisions until it's perfect.</p>
+                </div>
+                
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Launch & Support</h3>
+                    <p>We launch your website and provide training. You also get 30 days of free support for any questions.</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-3">
+                <button class="btn btn-primary btn-large" id="howItWorksCtaBtn">START STEP 1 NOW</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="client-videos" id="client-videos">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our <span class="text-accent">Clients Say</span></h2>
+                <div class="section-subtitle">Hear directly from business owners about their experience with Firevy.co</div>
+            </div>
+            
+            <div class="videos-grid">
+                <div class="video-container">
+                    <div class="video-player-wrapper horizontal" data-video-id="1">
+                        <video class="client-video-element" preload="metadata" muted playsinline>
+                            <source src="https://content.apisystem.tech/hls/medias/doeTOrKjlycTiLGRAPBV/media/transcoded_videos/cts-6af77c8080419e04_,360,480,720,1080,1440,p.mp4.urlset/master.m3u8" type="application/vnd.apple.mpegurl">
+                            Your browser doesn't support HTML5 video.
+                        </video>
+                        <div class="video-play-overlay">
+                            <i class="fas fa-play play-icon-large"></i>
+                        </div>
+                        <div class="video-controls">
+                            <button class="play-pause-btn">
+                                <i class="fas fa-play"></i>
+                            </button>
+                            <button class="mute-btn">
+                                <i class="fas fa-volume-mute"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Rajesh Kumar</h3>
+                        <p>UrbanStyle Fashion - "300% more leads after website launch"</p>
+                    </div>
+                </div>
+                
+                <div class="video-container">
+                    <div class="video-player-wrapper vertical" data-video-id="2">
+                        <video class="client-video-element" preload="metadata" muted playsinline>
+                            <source src="https://content.apisystem.tech/hls/medias/doeTOrKjlycTiLGRAPBV/media/transcoded_videos/cts-97ff179126c5c82d_,360,480,p.mp4.urlset/master.m3u8" type="application/vnd.apple.mpegurl">
+                            Your browser doesn't support HTML5 video.
+                        </video>
+                        <div class="video-play-overlay">
+                            <i class="fas fa-play play-icon-large"></i>
+                        </div>
+                        <div class="video-controls">
+                            <button class="play-pause-btn">
+                                <i class="fas fa-play"></i>
+                            </button>
+                            <button class="mute-btn">
+                                <i class="fas fa-volume-mute"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Priya Sharma</h3>
+                        <p>Business Consultant - "Professional website delivered in just 4 days"</p>
+                    </div>
+                </div>
+                
+                <div class="video-container">
+                    <div class="video-player-wrapper horizontal" data-video-id="3">
+                        <video class="client-video-element" preload="metadata" muted playsinline>
+                            <source src="https://assets.cdn.filesafe.space/doeTOrKjlycTiLGRAPBV/media/6821ad4a507209265031a117.mp4" type="video/mp4">
+                            Your browser doesn't support HTML5 video.
+                        </video>
+                        <div class="video-play-overlay">
+                            <i class="fas fa-play play-icon-large"></i>
+                        </div>
+                        <div class="video-controls">
+                            <button class="play-pause-btn">
+                                <i class="fas fa-play"></i>
+                            </button>
+                            <button class="mute-btn">
+                                <i class="fas fa-volume-mute"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Amit Patel</h3>
+                        <p>TechSolutions LLP - "Ranked #1 on Google after SEO optimization"</p>
+                    </div>
+                </div>
+                
+                <div class="video-container">
+                    <div class="video-player-wrapper horizontal" data-video-id="4">
+                        <video class="client-video-element" preload="metadata" muted playsinline>
+                            <source src="https://content.apisystem.tech/hls/medias/doeTOrKjlycTiLGRAPBV/media/transcoded_videos/cts-50be6edcb7b6993a_,360,480,720,1080,1440,p.mp4.urlset/master.m3u8" type="application/vnd.apple.mpegurl">
+                            Your browser doesn't support HTML5 video.
+                        </video>
+                        <div class="video-play-overlay">
+                            <i class="fas fa-play play-icon-large"></i>
+                        </div>
+                        <div class="video-controls">
+                            <button class="play-pause-btn">
+                                <i class="fas fa-play"></i>
+                            </button>
+                            <button class="mute-btn">
+                                <i class="fas fa-volume-mute"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Sneha Desai</h3>
+                        <p>HomeChef Delights - "Generated ₹5 Lakh+ in sales first month"</p>
+                    </div>
+                </div>
+                
+                <div class="video-container">
+                    <div class="video-player-wrapper vertical" data-video-id="5">
+                        <video class="client-video-element" preload="metadata" muted playsinline>
+                            <source src="https://content.apisystem.tech/hls/medias/doeTOrKjlycTiLGRAPBV/media/transcoded_videos/cts-7baecc1db8b695ca_,360,480,720,p.mp4.urlset/master.m3u8" type="application/vnd.apple.mpegurl">
+                            Your browser doesn't support HTML5 video.
+                        </video>
+                        <div class="video-play-overlay">
+                            <i class="fas fa-play play-icon-large"></i>
+                        </div>
+                        <div class="video-controls">
+                            <button class="play-pause-btn">
+                                <i class="fas fa-play"></i>
+                            </button>
+                            <button class="mute-btn">
+                                <i class="fas fa-volume-mute"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Vikram Singh</h3>
+                        <p>Architecture Firm - "From 2 to 50+ client inquiries monthly"</p>
+                    </div>
+                </div>
+                
+                <div class="video-container">
+                    <div class="video-player-wrapper horizontal" data-video-id="6">
+                        <video class="client-video-element" preload="metadata" muted playsinline>
+                            <source src="https://content.apisystem.tech/hls/medias/doeTOrKjlycTiLGRAPBV/media/transcoded_videos/cts-268153dd875760e2_,360,480,720,1080,1440,p.mp4.urlset/master.m3u8" type="application/vnd.apple.mpegurl">
+                            Your browser doesn't support HTML5 video.
+                        </video>
+                        <div class="video-play-overlay">
+                            <i class="fas fa-play play-icon-large"></i>
+                        </div>
+                        <div class="video-controls">
+                            <button class="play-pause-btn">
+                                <i class="fas fa-play"></i>
+                            </button>
+                            <button class="mute-btn">
+                                <i class="fas fa-volume-mute"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Neha Reddy</h3>
+                        <p>Marketing Agency - "Complete redesign in 7 days, now fast & beautiful"</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-3">
+                <button class="btn btn-primary" id="videosCtaBtn">READY FOR YOUR SUCCESS STORY?</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our <span class="text-primary">Recent Work</span></h2>
+                <div class="section-subtitle">Examples of websites we've created for our clients</div>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-img" style="background-color: #f0f7ff;">
+                        <i class="fas fa-tshirt" style="color: #4a6fa5;"></i>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>UrbanStyle Fashion</h3>
+                        <p>E-commerce fashion store with product filters, wishlist, and secure checkout.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">E-commerce</span>
+                            <span class="portfolio-tag">Fashion</span>
+                            <span class="portfolio-tag">Responsive</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <div class="portfolio-img" style="background-color: #f0fff4;">
+                        <i class="fas fa-utensils" style="color: #00a86b;"></i>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>HomeChef Delights</h3>
+                        <p>Food delivery website with online ordering, menu customization, and delivery tracking.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">Food Delivery</span>
+                            <span class="portfolio-tag">Online Ordering</span>
+                            <span class="portfolio-tag">Mobile App</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <div class="portfolio-img" style="background-color: #fff8f0;">
+                        <i class="fas fa-graduation-cap" style="color: #ff8c00;"></i>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>EduLearn Academy</h3>
+                        <p>Educational platform with course listings, student dashboards, and payment integration.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">Education</span>
+                            <span class="portfolio-tag">LMS</span>
+                            <span class="portfolio-tag">Membership</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-3">
+                <button class="btn btn-secondary" id="portfolioCtaBtn">VIEW MORE PROJECTS</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="founder">
+        <div class="container founder-container">
+            <div class="founder-image">
+                <div class="founder-img-placeholder">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+                <div class="founder-badge">
+                    100+ Websites Delivered
+                </div>
+            </div>
+            
+            <div class="founder-content">
+                <h2>Why Choose Firevy.co for Your Website?</h2>
+                <p>At Firevy.co, we don't just build websites—we build digital assets that grow your business. I started this agency after seeing how many businesses struggle with slow, outdated, or ineffective websites.</p>
+                <p>Most web developers take weeks or months to deliver a basic website. We've perfected a process that delivers <strong>high-quality, custom websites in 7 days or less</strong>.</p>
+                <p>Our team consists of experienced designers, developers, and SEO specialists who work together to create websites that:</p>
+                <ul class="service-features" style="list-style: none; margin-left: 0; padding-left: 0;">
+                    <li><i class="fas fa-check"></i> <strong>Convert visitors into customers</strong></li>
+                    <li><i class="fas fa-check"></i> <strong>Rank higher on Google</strong> with proper SEO</li>
+                    <li><i class="fas fa-check"></i> <strong>Load quickly</strong> on all devices</li>
+                    <li><i class="fas fa-check"></i> <strong>Look stunning</strong> on mobile and desktop</li>
+                </ul>
+                <p>We've delivered <strong>100+ websites</strong> for clients across India and internationally. Whether you need a simple business website or a complex e-commerce platform, we have the expertise to deliver exactly what you need.</p>
+                <p class="mt-2"><strong>Ready to get your professional website?</strong> Fill out our project form today and we'll start working on your website within 24 hours.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" id="cta">
+        <div class="container">
+            <h2>Ready to Get Your Professional Website?</h2>
+            <p>Stop struggling with outdated websites or complicated DIY platforms. Let Firevy.co build you a custom, high-converting website that attracts customers and grows your business.</p>
+            
+            <div class="mb-3">
+                <button class="btn btn-secondary btn-large" id="finalCtaBtn">YES! START MY WEBSITE PROJECT</button>
+            </div>
+            
+            <div class="guarantee-badge" style="background-color: #111; border-color: var(--accent);">
+                <i class="fas fa-shield-alt"></i> 100% SATISFACTION GUARANTEE: Love your website or we'll redesign it for FREE!
+            </div>
+            
+            <p class="mt-3" style="opacity: 0.8; font-size: 0.9rem;">Limited spots available. We only take on 15 website projects per month to ensure quality.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h4>Firevy.co</h4>
+                    <p>Professional website development agency delivering custom websites in 7 days or less. 100+ satisfied clients.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>What We Do</h4>
+                    <ul class="footer-links">
+                        <li><a href="#how-it-works">Custom Website Design</a></li>
+                        <li><a href="#how-it-works">E-commerce Development</a></li>
+                        <li><a href="#how-it-works">Website Redesign</a></li>
+                        <li><a href="#portfolio">View Our Portfolio</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-envelope"></i> sales@firevy.xyz</p>
+                    <p><i class="fas fa-phone"></i> +91 91991 3823959</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Gujrat, India</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Client Success</h4>
+                    <ul class="footer-links">
+                        <li><a href="#testimonials">Client Testimonials</a></li>
+                        <li><a href="#client-videos">Client Videos</a></li>
+                        <li><a href="#how-it-works">Our Process</a></li>
+                        <li><a href="#cta">Start a Project</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2024 Firevy.co | Professional Website Development Agency. All Rights Reserved.</p>
+                <div class="disclaimer">
+                    <p><strong>DISCLAIMER:</strong> Results may vary based on individual business needs and market conditions. The websites shown in our portfolio are real client projects. Delivery time may vary based on project complexity. We are not responsible for content provided by clients. All trademarks and logos are the property of their respective owners.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-file-alt"></i> Start Your Website Project</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Fill out this form to start your website project. We'll contact you within 24 hours to discuss your requirements.</p>
+                
+                <form id="projectForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="clientName">Full Name *</label>
+                            <input type="text" id="clientName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="clientEmail">Email Address *</label>
+                            <input type="email" id="clientEmail" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="clientPhone">Phone Number *</label>
+                            <input type="tel" id="clientPhone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="businessName">Business Name *</label>
+                            <input type="text" id="businessName" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>What type of website do you need? *</label>
+                        <div class="website-type-options">
+                            <div class="website-type-option" data-type="Business Website">
+                                <i class="fas fa-briefcase fa-2x"></i>
+                                <p>Business Website</p>
+                            </div>
+                            <div class="website-type-option" data-type="E-commerce Website">
+                                <i class="fas fa-shopping-cart fa-2x"></i>
+                                <p>E-commerce Website</p>
+                            </div>
+                            <div class="website-type-option" data-type="Website Redesign">
+                                <i class="fas fa-paint-brush fa-2x"></i>
+                                <p>Website Redesign</p>
+                            </div>
+                            <div class="website-type-option" data-type="Custom Web App">
+                                <i class="fas fa-code fa-2x"></i>
+                                <p>Custom Web App</p>
+                            </div>
+                        </div>
+                        <input type="hidden" id="websiteType" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="budget">What is your budget for this project? *</label>
+                        <select id="budget" required>
+                            <option value="">Select Budget Range</option>
+                            <option value="Under ₹20,000">Under ₹20,000</option>
+                            <option value="₹20,000 - ₹50,000">₹20,000 - ₹50,000</option>
+                            <option value="₹50,000 - ₹1,00,000">₹50,000 - ₹1,00,000</option>
+                            <option value="₹1,00,000+">₹1,00,000+</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="timeline">When do you need the website completed? *</label>
+                        <select id="timeline" required>
+                            <option value="">Select Timeline</option>
+                            <option value="ASAP (1-2 weeks)">ASAP (1-2 weeks)</option>
+                            <option value="Within 1 month">Within 1 month</option>
+                            <option value="Within 3 months">Within 3 months</option>
+                            <option value="Just exploring options">Just exploring options</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="projectDetails">Tell us about your project *</label>
+                        <textarea id="projectDetails" rows="4" placeholder="What does your business do? Who are your customers? What do you want your website to achieve?" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-block">SUBMIT PROJECT REQUEST</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // DOM Elements
+        const mainCtaBtn = document.getElementById('mainCtaBtn');
+        const testimonialCtaBtn = document.getElementById('testimonialCtaBtn');
+        const howItWorksCtaBtn = document.getElementById('howItWorksCtaBtn');
+        const videosCtaBtn = document.getElementById('videosCtaBtn');
+        const portfolioCtaBtn = document.getElementById('portfolioCtaBtn');
+        const finalCtaBtn = document.getElementById('finalCtaBtn');
+        const orderModal = document.getElementById('orderModal');
+        const closeModalBtn = document.querySelector('.close-modal');
+        const projectForm = document.getElementById('projectForm');
+        const websiteTypeOptions = document.querySelectorAll('.website-type-option');
+        const websiteTypeInput = document.getElementById('websiteType');
+        
+        // Open Order Modal
+        function openOrderModal() {
+            orderModal.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+        
+        // Close Order Modal
+        function closeOrderModal() {
+            orderModal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        
+        // Event Listeners for opening modal
+        mainCtaBtn.addEventListener('click', openOrderModal);
+        testimonialCtaBtn.addEventListener('click', openOrderModal);
+        howItWorksCtaBtn.addEventListener('click', openOrderModal);
+        videosCtaBtn.addEventListener('click', openOrderModal);
+        portfolioCtaBtn.addEventListener('click', () => {
+            document.getElementById('testimonials').scrollIntoView({ behavior: 'smooth' });
+        });
+        finalCtaBtn.addEventListener('click', openOrderModal);
+        closeModalBtn.addEventListener('click', closeOrderModal);
+        
+        // Close modal when clicking outside
+        window.addEventListener('click', (e) => {
+            if (e.target === orderModal) {
+                closeOrderModal();
+            }
+        });
+        
+        // Website Type Selection
+        websiteTypeOptions.forEach(option => {
+            option.addEventListener('click', () => {
+                websiteTypeOptions.forEach(opt => {
+                    opt.classList.remove('selected');
+                });
+                
+                option.classList.add('selected');
+                websiteTypeInput.value = option.getAttribute('data-type');
+            });
+        });
+        
+        // Form submission handler
+        projectForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('clientName').value;
+            const email = document.getElementById('clientEmail').value;
+            const phone = document.getElementById('clientPhone').value;
+            const business = document.getElementById('businessName').value;
+            const websiteType = document.getElementById('websiteType').value;
+            const budget = document.getElementById('budget').value;
+            const timeline = document.getElementById('timeline').value;
+            const details = document.getElementById('projectDetails').value;
+            
+            alert(`Thank you ${name}! Your project request for "${business}" has been submitted.\n\nWe will contact you at ${phone} and ${email} within 24 hours to discuss your ${websiteType} project.\n\nBudget: ${budget}\nTimeline: ${timeline}`);
+            
+            closeOrderModal();
+            projectForm.reset();
+            websiteTypeOptions.forEach(opt => opt.classList.remove('selected'));
+            websiteTypeInput.value = '';
+            
+            console.log("Project request submitted:", { name, email, phone, business, websiteType, budget, timeline, details });
+        });
+        
+        // Video Player Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Get all video player wrappers
+            const videoWrappers = document.querySelectorAll('.video-player-wrapper');
+            
+            videoWrappers.forEach(wrapper => {
+                const video = wrapper.querySelector('video');
+                const playOverlay = wrapper.querySelector('.video-play-overlay');
+                const playPauseBtn = wrapper.querySelector('.play-pause-btn');
+                const playPauseIcon = playPauseBtn.querySelector('i');
+                const muteBtn = wrapper.querySelector('.mute-btn');
+                const muteIcon = muteBtn.querySelector('i');
+                
+                // Set video to muted by default
+                video.muted = true;
+                
+                // Click on video or overlay to play/pause
+                wrapper.addEventListener('click', function(e) {
+                    // Don't trigger if clicking on control buttons
+                    if (e.target.closest('.play-pause-btn') || e.target.closest('.mute-btn')) {
+                        return;
+                    }
+                    
+                    if (video.paused) {
+                        video.play();
+                        wrapper.classList.add('playing');
+                        playPauseIcon.className = 'fas fa-pause';
+                    } else {
+                        video.pause();
+                        wrapper.classList.remove('playing');
+                        playPauseIcon.className = 'fas fa-play';
+                    }
+                });
+                
+                // Play/Pause button
+                playPauseBtn.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    
+                    if (video.paused) {
+                        video.play();
+                        wrapper.classList.add('playing');
+                        playPauseIcon.className = 'fas fa-pause';
+                    } else {
+                        video.pause();
+                        wrapper.classList.remove('playing');
+                        playPauseIcon.className = 'fas fa-play';
+                    }
+                });
+                
+                // Mute/Unmute button
+                muteBtn.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    
+                    video.muted = !video.muted;
+                    if (video.muted) {
+                        muteIcon.className = 'fas fa-volume-mute';
+                    } else {
+                        muteIcon.className = 'fas fa-volume-up';
+                    }
+                });
+                
+                // Update button when video ends
+                video.addEventListener('ended', function() {
+                    wrapper.classList.remove('playing');
+                    playPauseIcon.className = 'fas fa-play';
+                });
+                
+                // Pause other videos when one plays
+                video.addEventListener('play', function() {
+                    // Pause all other videos
+                    videoWrappers.forEach(otherWrapper => {
+                        if (otherWrapper !== wrapper) {
+                            const otherVideo = otherWrapper.querySelector('video');
+                            if (!otherVideo.paused) {
+                                otherVideo.pause();
+                                otherWrapper.classList.remove('playing');
+                                const otherPlayBtn = otherWrapper.querySelector('.play-pause-btn i');
+                                if (otherPlayBtn) {
+                                    otherPlayBtn.className = 'fas fa-play';
+                                }
+                            }
+                        }
+                    });
+                });
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                if (this.getAttribute('href') === '#') return;
+                
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 20,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Initialize the page
+        console.log("Firevy.co Website Loaded");
+        console.log("Professional Website Development Agency");
+    </script>
+</body>
+</html>
